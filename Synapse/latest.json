@@ -1,7 +1,7 @@
 {
-  "version": "0.8.15",
-  "name": "synapse-0.8.15-unified.vsix",
-  "size": 332773,
-  "hash": "7764d69e410f8f9b910ea6efebaddd4e9b0d568af107349beff64bbbafa1b9fc",
-  "signature": "39VGhNnOafpns+1Z/qzCacoNg4n33jRf10XSY9eWm3fmVVhGzkaTaxlmOFCSZR76PHBcYdhzaesR9icbKETHBQ=="
+  "version": "0.8.16",
+  "name": "synapse-0.8.16-unified.vsix",
+  "size": 333031,
+  "hash": "03ce27903f7171da959971702f0c2965ce17f31aee5829d419e1681a9b9e99af",
+  "signature": "8PQmdClIm0jZbt9MDa5xQOw3lywJKZleo24dNWQqy3IHHNL6Dv+ZrXBGS19mBeqcyTbjF7SkQKyMzBp9ihnXBA=="
 }
